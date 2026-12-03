@@ -16,11 +16,11 @@ BI 要做的是两件事：一是把口径统一，同一个指标在任何看�
 
 ## 功能地图
 
-<img src="assets/features.svg" alt="功能地图" width="100%">
+<img src="assets/features.png" alt="功能地图" width="100%">
 
 ## 产品架构
 
-<img src="assets/architecture.svg" alt="产品架构" width="100%">
+<img src="assets/architecture.png" alt="产品架构" width="100%">
 
 登录和权限由[多租户业务平台](https://github.com/chenminghuan-cn/multi-tenant-platform)统一管理。在 BI 里能看哪些项目、哪些指标，跟着平台上的角色走。
 
